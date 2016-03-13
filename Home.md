@@ -1,19 +1,19 @@
-# Tietorakenteiden harjoitustyö kevät 2016 periodi 3
+# Tietorakenteiden harjoitustyö kevät 2016 periodi 4
 ## Ohjaaja
 
-* Titti Malmivirta (tmalmivi at cs.helsinki.fi)
+* Elias Jääsaari (ejaasaar at cs.helsinki.fi)
 
 ## Aloitustilaisuus
-Kaikille pakollinen aloitustilaisuus perjantaina 22.1. klo 12-14 luokassa B119. Jos paikalle pääseminen on täysin mahdotonta, ota yhteyttä ohjaajaan etukäteen. 
+Kaikille pakollinen aloitustilaisuus maanantaina 14.3. klo 10-12 luokassa B222.
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-Ei kiinteitä ohjausaikoja, sovi ohjaajan kanssa. 
+Keskiviikkoisin klo 12-14
 
 ## Demotilaisuudet
-Kaikille pakollinen [demotilaisuus](Demotilaisuus) järjestetään keskiviikkona 2.3. klo 10-12 huoneessa A319. 
+Kaikille pakollinen [demotilaisuus](Demotilaisuus) järjestetään myöhemmin ilmoitettavana aikana.
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla. Työn pitää edetä joka viikko kurssin alussa ohjaajan kanssa sovitun aikataulun mukaan. Oletuksena käytetään kurssin yleistä [aikataulua](Aikataulu).
@@ -62,6 +62,3 @@ Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorake
 * 3: 40 p
 * 2: 35 p
 * 1: 30 p
-
-
-

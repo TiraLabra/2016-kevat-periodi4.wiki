@@ -10,7 +10,7 @@ Kaikille pakollinen aloitustilaisuus maanantaina 14.3. klo 10-12 luokassa B222.
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-Keskiviikkoisin klo 12-14
+Keskiviikkoisin klo 12-14 kerroksen 2 käytävällä. Ohjausta saa myös sähköpostilla ja kurssin IRC-kanavalla.
 
 ## Demotilaisuudet
 Kaikille pakollinen [demotilaisuus](Demotilaisuus) järjestetään myöhemmin ilmoitettavana aikana.

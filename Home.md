@@ -1,1 +1,67 @@
-Welcome to the 2016-kevat-periodi4 wiki!
+# Tietorakenteiden harjoitustyö kevät 2016 periodi 3
+## Ohjaaja
+
+* Titti Malmivirta (tmalmivi at cs.helsinki.fi)
+
+## Aloitustilaisuus
+Kaikille pakollinen aloitustilaisuus perjantaina 22.1. klo 12-14 luokassa B119. Jos paikalle pääseminen on täysin mahdotonta, ota yhteyttä ohjaajaan etukäteen. 
+
+## IRC
+Kurssin IRC-kanava on **#tiralabra** @IRCnet.
+
+## Ohjaus
+Ei kiinteitä ohjausaikoja, sovi ohjaajan kanssa. 
+
+## Demotilaisuudet
+Kaikille pakollinen [demotilaisuus](Demotilaisuus) järjestetään keskiviikkona 2.3. klo 10-12 huoneessa A319. 
+
+## Kurssin suorittaminen
+Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla. Työn pitää edetä joka viikko kurssin alussa ohjaajan kanssa sovitun aikataulun mukaan. Oletuksena käytetään kurssin yleistä [aikataulua](Aikataulu).
+ 
+Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista [täällä](Palautukset).
+
+Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
+
+Kurssin ensisijainen tavoite on oppia toteuttamaan itse tietorakenteita, ja tästä syystä tarvittavat algoritmit ja tietorakenteet tulee toteuttaa itse. Nyrkkisääntönä vain perustietotyyppejä, taulukoita ja merkkijonoja saa käyttää, muu on tehtävä itse, erityisesti Tietorakenteet-kurssilla opetellut rakenteet. Muita apuvälineitä, kuten tiedostonkäsittelyluokkia, saa tietenkin käyttää. Valmiita tietorakenteita (esim. Javassa: ArrayList, HashMap...) tai algoritmeja (esim. Collections.sort) ei saa käyttää lopullisessa työssä. Jos olet epävarma jonkin luokan käyttämisestä, kysy ohjaajalta. 
+ 
+Hyväksi koettu tapa tehdä työ vaiheittain on laittaa ensin kuntoon algoritmin ydin käyttäen kielen standardikirjastojen valmista kalustoa (jonot, keot, järjestämisalgoritmit). Kannattaa siis pyrkiä toteuttamaan algoritmin ydin nopeasti ja sen jälkeen korvata käytetty kalusto omilla toteutuksilla. Eli toteuttaa rajapintojen takana olevat rakenteet ja/tai algoritmit itse.  Tätä tapaa käytetään osapalautusten pohjana algoritmin/tietorakenteiden kehityksen osalta. Mikäli toteutat työn erilaisella lähestymistavalla, sovi työn edistymisen "Milestone":t jo 1. viikon aikana ohjaajan kanssa.
+
+Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, C), sen ohjelmointikäytänteitä noudattaen. 
+
+## 5 Opintopisteen arvoinen suoritus
+Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskustelee asiasta ohjaajan kanssa **kurssin alussa**. Esimerkki lisäopintopisteeseen oikeuttavasta tekijästä: huomattavasti yksityiskohtaisempi kirjallinen selonteko ohjelman toiminnasta ja pienten optimointien vertailu: 
+* Minkälaisilla syötteillä ohjelma toimii hyvin? Miksi? 
+* Minkälaisilla syötteillä ohjelma toimii huonosti? Miksi? 
+* Pseudokoodin ja todellisen koodin väliset ongelmat (esim. kuinka usein algoritmi joutuu muokkaamaan listaa muualta kuin alusta tai lopusta). Miten nämä voidaan parhaiten ottaa huomioon tietorakenteissa ja ohjelman yleisessä toiminnallisuudessa? 
+* Testaa ja raportoi muutaman optimoinnin/muutoksen tuoma vaihtelu ohjelman suorituskykyyn.
+* Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
+
+## Arvosteluperusteet
+* Ohjelma: 30 p
+   * Toimivuus ja ominaisuudet 10 p
+   * Testaus 10 p
+   * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
+   * Ohjelmakoodin selkeys 5 p
+
+* Dokumentaatio 10 p
+   * Aiheen määrittely 2p
+   * Ongelman toteutus 3p
+   * Testaus 3p (myös suorituskykytestaus!)
+   * Käyttöohje 2p
+
+* Arvostelu kurssin aikana 20p
+    * Vertaisarvioinnit 2 * 2p = 4p
+    * Viikkopalautukset 1p +  5 x 3p = 16 p
+
+(Yhteensä 60 p)
+
+Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorakenteita sekä toiminnallisuutta. Kukin työ arvioidaan omana kokonaisuutenaan, alla viitteelliset pisterajat.
+
+* 5: 50 p
+* 4: 45 p
+* 3: 40 p
+* 2: 35 p
+* 1: 30 p
+
+
+

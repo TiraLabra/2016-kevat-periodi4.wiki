@@ -3,6 +3,7 @@
 * Palautus 1: maanantai 21.3. klo 10:00
     * Aihe päätetty ja ilmoitettu ohjaajalle sähköpostitse
         - Ilmoita samalla myös käyttämäsi ohjelmointikieli ja aiotko suorittaa kurssin viiden opintopisteen laajuisena
+        - Tämä kannattaa tehdä hyvissä ajoin ennen maanantaita, varsinkin jos aiheen sopivuudesta on epävarmuutta
     * Dokumentaatio: [Määrittelydokumentti](Dokumentaatio) valmis
     * Versionhallinta: Alustettu versionhallinta (GitHub). Kaikki palautettava lisätään versionhallintaan, sähköpostilla ei palauteta mitään! Salli issuet vertaisarviointia varten: [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon).
     * Rekisteröidytty labtooliin: [http://tiralabtool.herokuapp.com/register](http://tiralabtool.herokuapp.com/register)

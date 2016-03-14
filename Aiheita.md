@@ -30,10 +30,6 @@ Suunnittele säännöllisten lauseiden tulkki, joka toimii esimerkiksi äärelli
 
 Suosituksi noussut aihe on esimerkiksi rogue-peleissä käytettävien luolien generointi. Tähän on tarjolla valmiita algoritmeja joita voi toteuttaa, mutta oma toteutus on myös täysin mahdollinen. Luolaston generointi voi joko olla etukäteen tapahtuva tai dynaamisesti pelin aikana kehittyvä pelaajan liikkumisen mukaan.
 
-### Merkkijonoalgoritmit
-
-Toteuta ohjelma, jolla voi nopeasti etsiä jopa gigatavujen kokoisesta tiedostosta, esiintyykö siinä tiettyä alijonoa (substring). Pienemmistä tiedostoista on mahdollista etsiä myös esimerkiksi pisimpiä toistuvia alijonoja. Aiheeseen liittyviä algoritmeja ja tietorakenteita ovat esim. Rabin-Karp, Knuth-Morris-Pratt, Manacherin algoritmi ja suffiksitaulukko. Myös esimerkiksi merkkijonojen järjestämisalgoritmien vertailu on mahdollista, esim. Burstsort, Radix sort.
-
 ### Optimointiongelmat
 
 Ratkaise yksi tai useampia NP-täydellinen ongelma, kuten kauppamatkustajan ongelma, reppuongelma tai MAX-SAT, mahdollisimman hyvin ja nopeasti. Voit esimerkiksi ratkaista kauppamatkustajan ongelman Suomen kaupungeilla. Metaheuristiikat kuten geneettiset algoritmit, lokaali haku ja simuloitu jäähtyminen (simulated annealing) ratkaisevat suuriakin ongelmia tehokkaasti, mutta niiden antama tulos ei ole välttämättä optimaalinen. Ongelmia voi ratkaista myös esimerkiksi approksimaatioalgoritmeilla, kuten Christofideen algoritmilla kauppamatkustajan ongelmaan.
@@ -42,9 +38,9 @@ Ratkaise yksi tai useampia NP-täydellinen ongelma, kuten kauppamatkustajan onge
 
 Maksimivirtaus-ongelmassa (max flow) tavoitteena on löytää mahdollisimman suuri virtaus verkon alkusolmusta loppusolmuun, kun jokaisella kaarella on kapasiteetti, jota virtaus ei saa ylittää. Algoritmeja ovat esimerkiksi Edmonds-Karp ja Dinicin algoritmi. Virtauslaskennalla on paljon erilaisia toteutettavissa olevia sovelluksia, kuten kahden erillisen ryhmän optimaalinen yhteensovitus ja baseball-eliminointi: http://jeffe.cs.illinois.edu/teaching/algorithms/2009/notes/17-maxflowapps.pdf
 
-### Salaus ja tietoturva
+### Merkkijonoalgoritmit
 
-
+Toteuta ohjelma, jolla voi nopeasti etsiä jopa gigatavujen kokoisesta tiedostosta, esiintyykö siinä tiettyä alijonoa (substring). Pienemmistä tiedostoista on mahdollista etsiä myös esimerkiksi pisimpiä toistuvia alijonoja. Aiheeseen liittyviä algoritmeja ja tietorakenteita ovat esim. Rabin-Karp, Knuth-Morris-Pratt, Manacherin algoritmi ja suffiksitaulukko. Myös esimerkiksi merkkijonojen järjestämisalgoritmien vertailu on mahdollista, esim. Burstsort, Radix sort.
 
 ### Laskennallinen geometria
 
@@ -56,6 +52,7 @@ Toteuta yksi (tai useampi, riippuen vaativuudesta) signaalinkäsittelyalgoritmi,
 
 ### Muuta kivaa (mahdollisesti vaativia)
 
+* Salaus: DES, RSA
 * Logiikka: DPLL
 * 3D-grafiikka: Säteenseuranta (ray tracing)
 * Funktionaaliset tietorakenteet: finger tree

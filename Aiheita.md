@@ -2,7 +2,7 @@ Aiheen voi keksiä itse, tai valita alla olevasta listasta itselleen mielenkiint
  
 ### Verkot ja polunetsintä
 
-Polunetsinnässä ohjelman tulee löytää tehokkaasti nopein/lyhin reitti verkossa kahden pisteen välillä. Hyvä artikkeli aiheesta: http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html. Verkon pisteet voivat olla esimerkiksi katuosoitteita, joukkoliikenteen pysäkkejä tai koordinaatteja. Vaihtoehtoisesti voi esimerkiksi löytää tehokkaasti nopeimman/lyhimmän reitin labyrintistä ulos. Labyrintti voi olla tehty esimerksi ASCII-merkeistä tai piirretty kuva.
+Polunetsinnässä ohjelman tulee löytää tehokkaasti nopein/lyhin reitti verkossa kahden pisteen välillä. Verkon pisteet voivat olla esimerkiksi katuosoitteita, joukkoliikenteen pysäkkejä tai koordinaatteja. Vaihtoehtoisesti voi esimerkiksi löytää tehokkaasti nopeimman/lyhimmän reitin labyrintistä ulos. Labyrintti voi olla tehty esimerksi ASCII-merkeistä tai piirretty kuva.
 
 Huom: pelkkä yksittäinen hakualgoritmi kuten A\* ei riitä aiheeksi, vaan esim. vähintään kahden eri reitinhakualgoritmin vertailu. Muita algoritmeja ovat esimerkiksi Jump Point Search, B\* ja A\*:n sisarukset Iterative Deepening A\*, SMA\*, D\* (liikkuvalle maalille).
 

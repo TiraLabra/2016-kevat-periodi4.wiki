@@ -30,7 +30,7 @@
 # Viikko 4
 
 * Palautus 4: maanantai 18.4. klo 10:00
-    * Vertaisarviointi tehtynä
+    * [Vertaisarviointi](Vertaisarvioinneista) tehtynä
     * Viikkoraportti numero 3
     * Dokumentaatio: Kirjoitettu koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.

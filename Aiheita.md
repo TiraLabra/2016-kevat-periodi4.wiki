@@ -32,7 +32,7 @@ Suosituksi noussut aihe on esimerkiksi rogue-peleissä käytettävien luolien ge
 
 ### Optimointiongelmat
 
-Ratkaise yksi tai useampia NP-täydellinen ongelma, kuten kauppamatkustajan ongelma, reppuongelma tai MAX-SAT, mahdollisimman hyvin ja nopeasti. Voit esimerkiksi ratkaista kauppamatkustajan ongelman Suomen kaupungeilla. Metaheuristiikat kuten geneettiset algoritmit, lokaali haku ja simuloitu jäähtyminen (simulated annealing) ratkaisevat suuriakin ongelmia tehokkaasti, mutta niiden antama tulos ei ole välttämättä optimaalinen. Ongelmia voi ratkaista myös esimerkiksi approksimaatioalgoritmeilla, kuten Christofideen algoritmilla kauppamatkustajan ongelmaan.
+Ratkaise yksi tai useampi NP-täydellinen ongelma, kuten kauppamatkustajan ongelma, reppuongelma tai MAX-SAT, mahdollisimman hyvin ja nopeasti. Voit esimerkiksi ratkaista kauppamatkustajan ongelman Suomen kaupungeilla. Metaheuristiikat kuten geneettiset algoritmit, lokaali haku ja simuloitu jäähtyminen (simulated annealing) ratkaisevat suuriakin ongelmia tehokkaasti, mutta niiden antama tulos ei ole välttämättä optimaalinen. Ongelmia voi ratkaista myös esimerkiksi approksimaatioalgoritmeilla, kuten Christofideen algoritmilla kauppamatkustajan ongelmaan.
 
 ### Virtauslaskenta
 

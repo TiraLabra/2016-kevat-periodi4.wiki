@@ -1,48 +1,63 @@
 Aiheen voi keksiä itse, tai valita alla olevasta listasta itselleen mielenkiintoinen aihe. Listalla olevat aiheet ovat vain ehdotuksia, niitä voi muokata ja kehittää - lopullinen aihe sovitaan yhdessä ohjaajan kanssa.
  
-###Verkot ja polunesintä
+### Verkot ja polunetsintä
 
-* Miten löydetään tehokkaasti nopein/lyhin reitti labyrintistä ulos. Labyrintti voi olla tehty esimerksi ascii-merkeistä tai piirretty kuva.
+Polunetsinnässä ohjelman tulee löytää tehokkaasti nopein/lyhin reitti verkossa kahden pisteen välillä. Hyvä artikkeli aiheesta: http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html. Verkon pisteet voivat olla esimerkiksi katuosoitteita, joukkoliikenteen pysäkkejä tai koordinaatteja. Vaihtoehtoisesti voi esimerkiksi löytää tehokkaasti nopeimman/lyhimmän reitin labyrintistä ulos. Labyrintti voi olla tehty esimerksi ASCII-merkeistä tai piirretty kuva.
 
-* Miten löydetään tehokkaasti nopein/lyhin reitti verkossa kahden pisteen välillä. Verkon pisteet voivat olla esimerkiksi katuosoitteita, joukkoliikenteen pysäkkejä tai koordinaatteja. Hyvä artikkeli aiheesta: http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html
-* huom: pelkkä A-star ei riitä aiheeksi, vaan esim. vähintään kahden eri reitinhakualgoritmin vertailu. 
+Huom: pelkkä yksittäinen hakualgoritmi kuten A\* ei riitä aiheeksi, vaan esim. vähintään kahden eri reitinhakualgoritmin vertailu. Muita algoritmeja ovat esimerkiksi Jump Point Search, B\* ja A\*:n sisarukset Iterative Deepening A\*, SMA\*, D\* (liikkuvalle maalille).
+
+### Tiedon tiivistys
+
+Tiedosto tulisi saada mahtumaan pienempään tilaan, miten tämä onnistuu? Toivottava lopullinen koko on 40-60% alkuperäisestä koosta. Tiedosto pitää myös pystyä avaamaan alkuperäiseen muotoon myöhemmin (häviötön pakkaus). Mahdollisia algoritmeja esimerkiksi Huffmanin koodaus, Lempel-Ziv-Welch. Pakkauksen tehokkuutta voi parantaa suorittamalla sille ensin jonkinlainen muunnos, kuten Burrows-Wheeler-muunnos.
  
-###Tiedon tiivistys
+### Tekoälyt
 
-* Tiedosto tulisi saada mahtumaan pienempään tilaan, miten tämä onnistuu? Toivottava lopullinen koko on 40-60% alkuperäisestä koosta. Tiedosto pitää myös pystyä avaamaan alkuperäiseen muotoon myöhemmin.
-    * Huffman
-    * Lempel Ziv
- 
-###Tekoälyt
+Shakki, go, laajennettu risti-nolla jne. ovat hauskoja ja haastavia pelejä. Niitä olisi kiva pelata tietokonetta vastaan, ja tehtävänäsi onkin kehittää valitsemallesi pelille tekoäly. Tekoälyn pitää pystyä pelaamaan niin ihmistä kuin itseään vastaan. Muita aiemmin tehtyjä vaihtoehtoja ovat muun muassa kivi-sakset-paperi -tekoäly, 15-pelin ratkaisija ja [Vindinium](http://vindinium.org/)-botti.
 
-* Shakki, go, laajennettu risti-nolla jne  ovat hauskoja ja haastavia pelejä. Niitä olisi kiva pelata tietokonetta vastaan, tehtävänäsi on kehittää valitsemallesi pelille tekoäly. Tekoälyn pitää pystyä pelaamaan niin ihmistä kuin itseään vastaan.
+### Tietorakennevertailut
 
-* Kivi-sakset-paperi on kaikille tuttu peli. Onnistutko toteuttamaan tekoälyn, joka päihittää ohjaajan? Kun tekoälysi on hyvä voit jatkaa kehitystä ottamalla mukaan vielä kaksi vaihtoehtoa: Lisko ja Spock. http://upload.wikimedia.org/wikipedia/commons/a/ad/Pierre_ciseaux_feuille_l%C3%A9zard_spock_aligned.svg sekä http://www.youtube.com/watch?v=x5Q6-wMx-K8
-
-* 15-pelin ratkaisija. Kaikille tuttu 15-peli voi olla haastava ratkaistava. Saatko kehitettyä ohjelman joka ratkaisee pelin kuin pelin? http://en.m.wikipedia.org/wiki/15_puzzle
-
-* Vindinium-botti http://vindinium.org/
-
-### Luolastogeneraattori
-* Suosituksi noussut aihe on esimerkiksi rogue-peleissä käytettävien luolien generointi. Tähän on tarjolla valmiita algoritmejä joita voi toteuttaa, mutta oma toteutus on myös täysin mahdollinen. Luolaston generointi voi joko olla etukäteen tapahtuva tai dynaamisesti pelin aikana kehittyvä pelaajan liikkumisen mukaan.
- 
- 
-###Tietorakennevertailut
 Tietorakenteita on monenlaisia, mikä olisi paras kuhunkin ongelmaan? Vertaile neljää eri tietorakennetta (esimerkiksi puita tai kekoja), joita ei ole käsitelty Tietorakenteet ja algoritmit -kurssilla. Tutki missä tilanteessa kukin on paras, eli missä tilanteessa käyttäisit kutakin rakennetta.
 
+### Matriisilaskin
 
-###Salaus ja Tietoturva
-* Tietoturva on tänä päivänä tärkeämpää kuin koskaan monien toimintojemme siirryttyä verkkoon. Salausta voi tehdä monilla eri tavoin ja moniin käyttötarkoituksiin, oheinen sivusta tarjoaa paljon kokeiltavaa aiheesta: http://rumkin.com/tools/cipher/index.php
+Suunnittele matriisilaskin, joka osaa operaatiot matriiseilla, kuten  yhteenlasku, kertolasku, käänteismatriisin laskeminen, determinantti, jälki, aste. Myös erilaiset matriisihajotelmat kuten singulaariarvoharjotelma ovat mahdollisia. Kertolasku tulisi mielellään toteuttaa naiivia algoritmia nopeammalla Strassenin algoritmilla.
 
-* Salauksia ja tiivistyksiä voi myös purkaa. Ylläolevan linkin kautta löydät paljon ideoita - voit myös ryhtyä tutkimaan esimerkiksi merkkein frekvenssejä ja analysoida sitä kautta salattua tiedostoa. Tämä liittyy läheisesti myös Huffmann-tiivistettyyn dataan: http://rumkin.com/tools/cipher/frequency.php
+### Säännöllisten lausekkeiden tulkki
+
+Suunnittele säännöllisten lauseiden tulkki, joka toimii esimerkiksi äärellisten automaattien avulla. Ohjelma voi esimerkiksi tulostaa sille annetusta tiedostosta rivit, jotka säännöllinen lauseke hyväksyy. Säännöllisten lausekkeiden käytännön hyötyjä ohjelmoinnissa voi lukea esimerkiksi artikkelista http://blog.stevenlevithan.com/archives/10-reasons-to-learn-and-use-regular-expressions.
+
+### Luolastogeneraattori
+
+Suosituksi noussut aihe on esimerkiksi rogue-peleissä käytettävien luolien generointi. Tähän on tarjolla valmiita algoritmeja joita voi toteuttaa, mutta oma toteutus on myös täysin mahdollinen. Luolaston generointi voi joko olla etukäteen tapahtuva tai dynaamisesti pelin aikana kehittyvä pelaajan liikkumisen mukaan.
+
+### Merkkijonoalgoritmit
+
+Toteuta ohjelma, jolla voi nopeasti etsiä jopa gigatavujen kokoisesta tiedostosta, esiintyykö siinä tiettyä alijonoa (substring). Pienemmistä tiedostoista on mahdollista etsiä myös esimerkiksi pisimpiä toistuvia alijonoja. Aiheeseen liittyviä algoritmeja ja tietorakenteita ovat esim. Rabin-Karp, Knuth-Morris-Pratt, Manacherin algoritmi ja suffiksitaulukko. Myös esimerkiksi merkkijonojen järjestämisalgoritmien vertailu on mahdollista, esim. Burstsort, Radix sort.
+
+### Optimointiongelmat
+
+Ratkaise yksi tai useampia NP-täydellinen ongelma, kuten kauppamatkustajan ongelma, reppuongelma tai MAX-SAT, mahdollisimman hyvin ja nopeasti. Voit esimerkiksi ratkaista kauppamatkustajan ongelman Suomen kaupungeilla. Metaheuristiikat kuten geneettiset algoritmit, lokaali haku ja simuloitu jäähtyminen (simulated annealing) ratkaisevat suuriakin ongelmia tehokkaasti, mutta niiden antama tulos ei ole välttämättä optimaalinen. Ongelmia voi ratkaista myös esimerkiksi approksimaatioalgoritmeilla, kuten Christofideen algoritmilla kauppamatkustajan ongelmaan.
+
+### Virtauslaskenta
+
+Maksimivirtaus-ongelmassa (max flow) tavoitteena on löytää mahdollisimman suuri virtaus verkon alkusolmusta loppusolmuun, kun jokaisella kaarella on kapasiteetti, jota virtaus ei saa ylittää. Algoritmeja ovat esimerkiksi Edmonds-Karp ja Dinicin algoritmi. Virtauslaskennalla on paljon erilaisia toteutettavissa olevia sovelluksia, kuten kahden erillisen ryhmän optimaalinen yhteensovitus ja baseball-eliminointi: http://jeffe.cs.illinois.edu/teaching/algorithms/2009/notes/17-maxflowapps.pdf
+
+### Salaus ja tietoturva
 
 
-###Signaalinkäsittely (kuva, ääni)
-Toteuta yksi (tai useampi, riippuen vaativuudesta) signaalinkäsittelyalgoritmi ja raportoi tuloksista. Useat signaalinkäsittelyn algoritmit hyödyntävät matriisilaskentaa ja lineaarialgebraa, joten niiden tunteminen on hyödyksi.
 
-###Muuta kivaa
-* Rahtifirma NopsaToimitus haluaa optimoida konttikuljetuksissa käytettävän tilan. Suunnittele miten voidaan täyttää yksi tai useampi kontti mahdollisimman tehokkaasti, jos tiedetään pakettien määrä ja koot. Ideaa voi hakea kuutiopalapelin ratkaisijasta.
- 
-* Suunnittele säännöllisten lauseiden tulkki. Miksi? Loistava vastaus: http://blog.stevenlevithan.com/archives/10-reasons-to-learn-and-use-regular-expressions
- 
-* Matriisien laskenta käsin on rankkaa puuhaa. Suunnittele matriisilaskin joka osaa perusoperaatioiden lisäksi laskea matriisin determinantin.
+### Laskennallinen geometria
+
+Laskennallisen geometrian ongelmia ovat muun muassa lähimmän pisteparin löytäminen nopeasti pistejoukosta sekä konveksin peitteen (convex hull) löytäminen pistejoukolla. Voi myös piirtää esimerkiksi Voronoin diagrammeja pistejoukoille eri metriikoilla.
+
+### Signaalinkäsittely (kuva, ääni)
+
+Toteuta yksi (tai useampi, riippuen vaativuudesta) signaalinkäsittelyalgoritmi, kuten nopea Fourier-muunnos, ja raportoi tuloksista. Useat signaalinkäsittelyn algoritmit hyödyntävät lineaarialgebraa ja matriisilaskentaa, joten niiden tunteminen on hyödyksi.
+
+### Muuta kivaa (mahdollisesti vaativia)
+
+* Logiikka: DPLL
+* 3D-grafiikka: Säteenseuranta (ray tracing)
+* Funktionaaliset tietorakenteet: finger tree
+* Lineaarinen ohjelmointi: simplex-algoritmi
+* Satunnaislukujen generoiminen

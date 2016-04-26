@@ -3,10 +3,6 @@
 
 * Elias Jääsaari (ejaasaar at cs.helsinki.fi)
 
-## Aloitustilaisuus
-* Kaikille pakollinen aloitustilaisuus maanantaina 14.3. klo 10-12 luokassa B222
-* [Aloitustilaisuuden kalvot](https://www.cs.helsinki.fi/u/ejaasaar/tiralabra.pdf)
-
 ## Demotilaisuus
 Demotilaisuus 4.5. klo 12-14 salissa DK117
 

@@ -7,14 +7,14 @@
 * Kaikille pakollinen aloitustilaisuus maanantaina 14.3. klo 10-12 luokassa B222
 * [Aloitustilaisuuden kalvot](https://www.cs.helsinki.fi/u/ejaasaar/tiralabra.pdf)
 
+## Demotilaisuus
+Demotilaisuus 4.5. klo 12-14 salissa DK117
+
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
 Keskiviikkoisin klo 12-14 kerroksen 2 käytävällä. Ohjausta saa myös sähköpostilla ja kurssin IRC-kanavalla.
-
-## Demotilaisuudet
-Kaikille pakollinen [demotilaisuus](Demotilaisuus) järjestetään myöhemmin ilmoitettavana aikana.
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla. Työn pitää edetä joka viikko kurssin alussa ohjaajan kanssa sovitun aikataulun mukaan. Oletuksena käytetään kurssin yleistä [aikataulua](Aikataulu).

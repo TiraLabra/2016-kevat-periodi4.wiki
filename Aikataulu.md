@@ -56,7 +56,7 @@
 # Viikko 7
 
 * Viimeistely
-* Demotilaisuus
+* **Demotilaisuus 4.5. klo 12-14 salissa DK117**
 
 # LOPULLINEN PALAUTUS maanantai 16.5. klo 10:00
 * Dokumentaatio: 
